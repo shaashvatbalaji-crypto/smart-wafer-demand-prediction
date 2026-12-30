@@ -51,7 +51,7 @@
 
 ## 💡 Executive Summary & Product Overview
 
-The **Smart Wafer Demand Prediction System** is an enterprise AI/ML intelligence platform designed for semiconductor manufacturing executives, foundry planners, financial analysts, and venture investors. It solves the complex challenge of estimating future silicon wafer demand (300mm equivalent monthly wafer starts) across leading-edge and legacy fabrication nodes.
+The **Smart Wafer Demand Prediction System** is  an enterprise AI/ML intelligence platform designed for semiconductor manufacturing executives, foundry planners, financial analysts, and venture investors. It solves the complex challenge of estimating future silicon wafer demand (300mm equivalent monthly wafer starts) across leading-edge and legacy fabrication nodes.
 
 ### **The Semiconductor Demand Challenge**
 Silicon wafer fabrication requires massive capital expenditures ($10B–$20B+ per fab) and multi-month lead times. Underestimating wafer demand results in severe supply chain bottlenecks and lost market share, while overestimating leads to costly underutilized fab capacity. 
